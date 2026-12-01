@@ -1,4 +1,4 @@
-# TP Kubernetes – Découverte et prise en main avec Minikube
+# TP Kubernetes – KASZAK Théo – Découverte et prise en main avec Minikube
 
 ## Environnement
 
